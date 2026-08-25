@@ -1,4 +1,4 @@
 interface:
-  display_name: "Volcengine Text to Video"
-  short_description: "Generate text-only Ark videos with configurable models and task recovery"
-  default_prompt: "Use $volcengine-text-to-video to generate and download a video from my text description."
+  display_name: "Volcengine Seedance Video"
+  short_description: "Generate Ark text and image videos with batch recovery"
+  default_prompt: "Use $volcengine-text-to-video to generate Seedance videos from my prompts and local images."
