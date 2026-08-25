@@ -1,0 +1,5 @@
+volcengine-text-to-video/.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.part

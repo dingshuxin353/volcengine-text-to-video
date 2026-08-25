@@ -1,0 +1,4 @@
+interface:
+  display_name: "Volcengine Text to Video"
+  short_description: "Generate text-only Ark videos with configurable models and task recovery"
+  default_prompt: "Use $volcengine-text-to-video to generate and download a video from my text description."
